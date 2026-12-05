@@ -36,14 +36,14 @@
 
 .tab-btn:hover {
     background-color: #f1f5f9;
-    color: #0284c7;
-    border-color: #bae6fd;
+    color: #1e3a8a;
+    border-color: #bfd3fe;
 }
 
 .tab-btn.active {
-    background-color: #0284c7;
+    background-color: #1e3a8a;
     color: #ffffff;
-    border-color: #0284c7;
+    border-color: #1e3a8a;
     box-shadow: 0 4px 14px 0 rgba(2, 132, 199, 0.3);
 }
 

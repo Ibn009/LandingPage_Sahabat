@@ -10,7 +10,7 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -19,17 +19,20 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        sans: ['"Poppins"', 'sans-serif'],
                     },
                     colors: {
                         brand: {
-                            50: '#f0f9ff',
-                            100: '#e0f2fe',
-                            500: '#0284c7',
-                            600: '#0369a1',
-                            700: '#075985',
-                            800: '#0c4a6e',
-                            900: '#0f172a',
+                            50: '#eef4ff',
+                            100: '#dbe6fe',
+                            200: '#bfd3fe',
+                            300: '#93b4fd',
+                            400: '#6091fa',
+                            500: '#1e40af',
+                            600: '#1e3a8a',
+                            700: '#172554',
+                            800: '#11203f',
+                            900: '#0a1530',
                         }
                     }
                 }
@@ -43,20 +46,20 @@
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
 
     <!-- Top Header -->
-    <header class="bg-white border-b border-slate-200 sticky top-0 z-40">
+    <header class="bg-gradient-to-r from-brand-900 via-brand-800 to-brand-700 border-b border-white/10 sticky top-0 z-40">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
             <a href="index.html" class="flex items-center gap-3">
                 <img src="assets/logo-sahabat-tiketpay.png" 
                      alt="Logo Sahabat TIKETPAY" 
-                     class="w-9 h-9 rounded-xl border border-slate-200">
+                     class="w-9 h-9 rounded-xl border border-white/20">
                 <div>
-                    <span class="text-base font-extrabold text-slate-900 block leading-none">Sahabat <span class="text-brand-600">TIKETPAY</span></span>
-                    <span class="text-[11px] text-slate-500 font-medium">Account &amp; Data Deletion Center</span>
+                    <span class="text-base font-extrabold text-white block leading-none">Sahabat <span class="text-brand-300">TIKETPAY</span></span>
+                    <span class="text-[11px] text-blue-200 font-medium">Account &amp; Data Deletion Center</span>
                 </div>
             </a>
             <div class="flex items-center gap-4 text-xs font-semibold">
-                <a href="index.html" class="text-slate-600 hover:text-brand-600 transition-colors">Beranda</a>
-                <a href="kebijakan-privasi.html" class="text-slate-600 hover:text-brand-600 transition-colors">Kebijakan Privasi</a>
+                <a href="index.html" class="text-blue-100 hover:text-white transition-colors">Beranda</a>
+                <a href="kebijakan-privasi.html" class="text-blue-100 hover:text-white transition-colors">Kebijakan Privasi</a>
             </div>
         </div>
     </header>
@@ -65,14 +68,14 @@
     <main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
 
         <!-- Hero Title Card -->
-        <div class="bg-gradient-to-r from-slate-900 via-brand-900 to-slate-900 text-white rounded-3xl p-7 sm:p-10 shadow-xl mb-10">
+        <div class="bg-gradient-to-r from-brand-900 via-brand-800 to-brand-700 text-white rounded-3xl p-7 sm:p-10 shadow-xl mb-10">
             <div class="inline-flex items-center gap-2 bg-rose-500/20 text-rose-300 border border-rose-400/30 px-3 py-1 rounded-full text-xs font-bold mb-4">
                 <i class="fa-solid fa-user-xmark"></i> Account Deletion &amp; Data Removal Request
             </div>
             <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight mb-3">
                 Panduan &amp; Permohonan Penghapusan Akun Sahabat TIKETPAY
             </h1>
-            <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl">
+            <p class="text-blue-100 text-sm sm:text-base leading-relaxed max-w-3xl">
                 Sesuai komitmen privasi <strong>Sahabat TIKETPAY</strong> (Developer: <strong>Onewanta</strong> &bull; ID Paket: <code>com.onewanta.sahabattiket</code>) dan kebijakan Keamanan Data Google Play, Anda memiliki kontrol penuh untuk menghapus akun beserta seluruh Data Pribadi Anda kapan saja, baik secara langsung di dalam aplikasi maupun melalui permohonan formulir di halaman ini.
             </p>
         </div>
@@ -104,7 +107,7 @@
                         </p>
                     </div>
                     <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-white">
-                        <img src="assets/step1-akun.jpg" alt="Langkah 1: Menu Akun dan Ikon Pengaturan" class="w-full h-auto object-contain">
+                        <img src="assets/step1-akun.jpg?v=3" alt="Langkah 1: Menu Akun dan Ikon Pengaturan" class="w-full h-auto object-contain">
                     </div>
                 </div>
 
@@ -119,8 +122,14 @@
                             Pada halaman <strong>Setting</strong>, periksa informasi akun Anda, kemudian gulir ke bagian bawah dan ketuk tombol <strong>Hapus Akun</strong> (di sebelah kiri tombol Logout).
                         </p>
                     </div>
-                    <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-white">
-                        <img src="assets/step2-setting.jpg" alt="Langkah 2: Halaman Setting dan Tombol Hapus Akun" class="w-full h-auto object-contain">
+                    <div class="relative rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-white">
+                        <img src="assets/step2-setting.jpg?v=2" alt="Langkah 2: Halaman Setting dan Tombol Hapus Akun" class="w-full h-auto object-contain">
+                        <!-- Penunjuk arah ke menu Hapus Akun -->
+                        <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 698 1600"
+                            preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <polygon points="50,972 128,972 128,958 168,981 128,1004 128,990 50,990"
+                                fill="#dc2626" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" />
+                        </svg>
                     </div>
                 </div>
 
@@ -136,7 +145,7 @@
                         </p>
                     </div>
                     <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-white">
-                        <img src="assets/step3-konfirmasi.jpg" alt="Langkah 3: Dialog Konfirmasi Hapus Akun" class="w-full h-auto object-contain">
+                        <img src="assets/step3-konfirmasi.jpg?v=2" alt="Langkah 3: Dialog Konfirmasi Hapus Akun" class="w-full h-auto object-contain">
                     </div>
                 </div>
 
@@ -282,7 +291,7 @@
             <div class="flex items-center gap-4">
                 <a href="index.html" class="hover:text-slate-900">Beranda</a>
                 <a href="kebijakan-privasi.html" class="hover:text-slate-900">Kebijakan Privasi</a>
-                <a href="syarat-dan-ketentuan.html" class="hover:text-slate-900">Syarat &amp; Ketentuan</a>
+                <a href="persyaratan-layanan.html" class="hover:text-slate-900">Persyaratan Layanan</a>
             </div>
         </div>
     </footer>
